@@ -84,7 +84,7 @@
     </div>
 
     <h2>1. Cihazınızda saklanan veriler</h2>
-    <p>Aşağıdaki veriler yalnızca cihazınızda tutulur ve geliştiriciye gönderilmez:</p>
+    <p>Aşağıdaki veriler cihazınızın özel uygulama depolama alanında tutulur ve geliştiriciye gönderilmez (Android’in Google hesabı yedeklemesi için bu bölümün sonuna bakın):</p>
     <ul>
       <li>Kaydettiğiniz kelimeler, flashcard’lar, tekrar geçmişi ve istatistikler</li>
       <li>Uygulama ayarları, dil tercihleri ve okuma ilerlemesi</li>
@@ -114,7 +114,7 @@
     <h3>Google ML Kit (cihaz içi çeviri)</h3>
     <p>Dokunduğunuz kelimeler cihazınızda ML Kit ile çevrilir. Dil modelleri (dil başına yaklaşık 30 MB) Google’dan indirilir; çeviri işlemi
       cihazınızda yapılır ve çevrilen metin cihazdan çıkmaz. Eksik dil modelleri Wi-Fi bağlantısında arka planda indirilebilir. ML Kit, hizmeti işletmek ve kullanımı ölçmek için cihaz ve uygulama bilgileri,
-      performans ve tanı ölçümleri ile seçilen kaynak ve hedef dil gibi sınırlı teknik bilgileri Google’a gönderebilir. Model indirirken,
+      performans ve tanı ölçümleri ile seçilen kaynak ve hedef dil gibi sınırlı teknik bilgileri; uzaktan yapılandırma için de Firebase kurulum kimliği gibi bir kurulum tanımlayıcısını Google’a gönderebilir. Model indirirken,
       her internet bağlantısında olduğu gibi IP adresiniz Google’a ulaşır.
       <a href="https://developers.google.com/ml-kit/terms">ML Kit Koşulları</a> ·
       <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a></p>
@@ -178,7 +178,7 @@
       Uygulama verileri, Android’in diğer uygulamaların erişimine kapalı özel uygulama depolama alanında tutulur.</p>
 
     <h2>9. Haklarınız</h2>
-    <p>KVKK’nın 11. maddesinde sayılan haklarınızı (bilgi isteme, düzeltme, silme, itiraz vb.) veya Türkiye dışında yaşıyorsanız AB Genel Veri
+    <p>KVKK’nın 11. maddesinde sayılan haklarınızı (bilgi isteme, düzeltme, silme, itiraz vb.) veya size uygulanıyorsa AB Genel Veri
       Koruma Tüzüğü (GDPR) gibi diğer mevzuattan doğan benzer haklarınızı kullanmak için
       <a href="mailto:gordionlingua@gmail.com">gordionlingua@gmail.com</a> adresine yazabilirsiniz. Başvurular KVKK’nın 13. maddesi uyarınca
       en geç 30 gün içinde yanıtlanır. Kişisel Verileri Koruma Kurulu’na veya bulunduğunuz ülkenin yetkili makamına şikâyet hakkınız saklıdır. Talebin size ait olduğunu doğrulamak için
@@ -215,7 +215,7 @@
     </div>
 
     <h2>1. Data stored on your device</h2>
-    <p>The following data is kept only on your device and is not sent to the developer:</p>
+    <p>The following data is kept in your device’s private app storage and is not sent to the developer (see the end of this section for Android’s Google account backup):</p>
     <ul>
       <li>Words you save, flashcards, review history and statistics</li>
       <li>App settings, language preferences and reading progress</li>
@@ -247,7 +247,7 @@
     <p>Words you tap are translated on your device with ML Kit. Language models (about 30 MB per language) are downloaded from Google;
       translation happens on your device and the translated text does not leave it. Missing language models may be downloaded in the background over Wi-Fi. To operate the service and measure usage, ML Kit may
       send Google limited technical information such as device and app information, performance and diagnostic metrics, and the selected
-      source and target languages. As with any internet connection, your IP address reaches Google when a model is downloaded.
+      source and target languages, as well as an installation identifier (such as a Firebase installation ID) for remote configuration. As with any internet connection, your IP address reaches Google when a model is downloaded.
       <a href="https://developers.google.com/ml-kit/terms">ML Kit Terms</a> ·
       <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p>
 
@@ -310,8 +310,8 @@
       App data is kept in Android’s private app storage, which other apps cannot access.</p>
 
     <h2>9. Your rights</h2>
-    <p>To exercise your rights under Article 11 of the KVKK (to request information, correction, deletion, to object, etc.) or, if you live
-      outside Turkey, similar rights under other laws such as the EU GDPR, write to
+    <p>To exercise your rights under Article 11 of the KVKK (to request information, correction, deletion, to object, etc.) or similar rights
+      under other laws that apply to you, such as the EU GDPR, write to
       <a href="mailto:gordionlingua@gmail.com">gordionlingua@gmail.com</a>. Requests are answered within 30 days at the latest under
       Article 13 of the KVKK. You may also complain to the Turkish Personal Data Protection Authority or your local authority. Additional
       information may be requested to verify that the request is yours. The developer does not keep a copy of your word lists, your
@@ -347,7 +347,7 @@
     </div>
 
     <h2>1. Datos guardados en tu dispositivo</h2>
-    <p>Los siguientes datos se guardan solo en tu dispositivo y no se envían al desarrollador:</p>
+    <p>Los siguientes datos se guardan en el almacenamiento privado de la aplicación en tu dispositivo y no se envían al desarrollador (consulta el final de esta sección sobre la copia de seguridad de Android en tu cuenta de Google):</p>
     <ul>
       <li>Las palabras que guardas, las tarjetas, el historial de repaso y las estadísticas</li>
       <li>Los ajustes de la aplicación, las preferencias de idioma y el progreso de lectura</li>
@@ -380,7 +380,7 @@
     <p>Las palabras que tocas se traducen en tu dispositivo con ML Kit. Los modelos de idioma (unos 30 MB por idioma) se descargan de Google;
       la traducción se hace en tu dispositivo y el texto traducido no sale de él. Los modelos que falten pueden descargarse en segundo plano con wifi. Para operar el servicio y medir su uso, ML Kit puede enviar a
       Google información técnica limitada, como información del dispositivo y de la aplicación, métricas de rendimiento y diagnóstico, y los
-      idiomas de origen y destino elegidos. Como en cualquier conexión a internet, tu dirección IP llega a Google al descargar un modelo.
+      idiomas de origen y destino elegidos, así como un identificador de instalación (como el ID de instalación de Firebase) para la configuración remota. Como en cualquier conexión a internet, tu dirección IP llega a Google al descargar un modelo.
       <a href="https://developers.google.com/ml-kit/terms">Condiciones de ML Kit</a> ·
       <a href="https://policies.google.com/privacy">Política de privacidad de Google</a></p>
 
@@ -445,8 +445,8 @@
       Los datos de la Aplicación se guardan en el almacenamiento privado de Android, al que otras aplicaciones no pueden acceder.</p>
 
     <h2>9. Tus derechos</h2>
-    <p>Para ejercer los derechos del artículo 11 de la KVKK (solicitar información, rectificación, supresión, oposición, etc.) o, si vives fuera de
-      Turquía, derechos similares según otras leyes como el RGPD de la UE, escribe a <a href="mailto:gordionlingua@gmail.com">gordionlingua@gmail.com</a>.
+    <p>Para ejercer los derechos del artículo 11 de la KVKK (solicitar información, rectificación, supresión, oposición, etc.) o derechos similares
+      según otras leyes que te sean aplicables, como el RGPD de la UE, escribe a <a href="mailto:gordionlingua@gmail.com">gordionlingua@gmail.com</a>.
       Las solicitudes se responden en un plazo máximo de 30 días según el artículo 13 de la KVKK. Se reserva tu derecho a reclamar ante la Autoridad
       turca de Protección de Datos Personales o tu autoridad local. Puede pedirse información adicional para verificar que la solicitud es tuya.
       El desarrollador no guarda una copia de tus listas de palabras, tu progreso ni el contenido que añades. Las solicitudes sobre los datos
