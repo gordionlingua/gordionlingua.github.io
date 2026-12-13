@@ -65,7 +65,7 @@
   <!-- ═══════════════════════════ TÜRKÇE ═══════════════════════════ -->
   <article id="tr" lang="tr">
     <h1>KVKK Aydınlatma Metni ve Gizlilik Politikası</h1>
-    <p class="date">Yürürlük tarihi: 30 Ekim 2026</p>
+    <p class="date">Yürürlük tarihi: 13 Aralık 2026</p>
 
     <p>Bu politika, <strong>Gordion Lingua</strong> Android uygulamasının (“Uygulama”) hangi verileri nasıl işlediğini açıklar.
       Uygulama, bağımsız geliştirici Mehmet Ali Canyurt tarafından <strong>Gordion Lingua</strong> geliştirici adıyla geliştirilmektedir.
@@ -74,13 +74,13 @@
 
     <div class="summary">
       <strong>Kısaca:</strong> Uygulamada üyelik veya hesap yoktur ve geliştiricinin verilerinizi topladığı bir sunucu bulunmaz.
-      Kelimeleriniz, ilerlemeniz ve ayarlarınız cihazınızda saklanır. Çeviri, analiz ve ses tanıma gibi bazı özellikler,
-      yalnızca siz kullandığınızda, ilgili metni veya ses kaydını aşağıda listelenen üçüncü taraf hizmetlere gönderir.
-      Geliştirici kendi barındırdığı bir sunucu işletmez. Size ait bilgiler geliştiriciye doğrudan yalnızca siz bize e-posta
-      gönderirseniz veya bir yapay zekâ yanıtını bildirirseniz ulaşır (bölüm 3). Bunun dışında geliştirici, Google Play Console’da indirme, satış ve abonelik raporlarını; Android’in teşhis
-      verisi paylaşımı açık cihazlardan gönderdiği kilitlenme ve “uygulama yanıt vermiyor” raporlarını (ör. cihaz modeli, Android ve
-      uygulama sürümü, hata kaydı) görebilir. AdMob panelinde ise reklam gösterim ve gelir istatistiklerini görebilir. Bu raporların
-      kapsamı Google’ın koşullarıyla belirlenir; geliştirici bunları yalnızca uygulamayı iyileştirmek ve hataları gidermek için kullanır.
+      Kelimeleriniz, ilerlemeniz, ses kayıtlarınız ve ayarlarınız cihazınızda saklanır. Uygulamanın bu sürümünde
+      <strong>yapay zekâ özellikleri, reklam ve uygulama içi satın alma yoktur</strong>. Kelime çevirisi Google ML Kit ile cihazınızda yapılır;
+      bunun için dil modelleri Google’dan indirilir. Size ait bilgiler geliştiriciye doğrudan yalnızca siz bize e-posta gönderirseniz
+      ulaşır (bölüm 3). Bunun dışında geliştirici, Google Play Console’da indirme istatistiklerini ve Android’in teşhis verisi paylaşımı
+      açık cihazlardan gönderdiği kilitlenme ve “uygulama yanıt vermiyor” raporlarını (ör. cihaz modeli, Android ve uygulama sürümü,
+      hata kaydı) görebilir. Bu raporların kapsamı Google’ın koşullarıyla belirlenir; geliştirici bunları yalnızca uygulamayı
+      iyileştirmek ve hataları gidermek için kullanır.
     </div>
 
     <h2>1. Cihazınızda saklanan veriler</h2>
@@ -88,141 +88,106 @@
     <ul>
       <li>Kaydettiğiniz kelimeler, flashcard’lar, tekrar geçmişi ve istatistikler</li>
       <li>Uygulama ayarları, dil tercihleri ve okuma ilerlemesi</li>
-      <li>Girdiğiniz Groq API anahtarı (uygulamanın, diğer uygulamaların erişemediği özel depolama alanında)</li>
-      <li>Uygulama içinde oluşturduğunuz ses kayıtları</li>
-      <li>Çeviri önbelleği: aynı metni yeniden çevirmemek için daha önce çevrilen kelime ve cümleler ile çevirileri</li>
-      <li>Uygulamada açtığınız PDF ve e-kitap dosyaları (dosyalar bir sunucuya yüklenmez)</li>
+      <li>Uygulamada açtığınız PDF ve e-kitap dosyaları ve yapıştırdığınız metinler (bir sunucuya yüklenmez)</li>
+      <li>Ses kayıtları: telefonun okuma sesiyle oluşturduğunuz cümle ve paragraf kayıtları ile okuma pratiğinde mikrofonla kaydettiğiniz kendi sesiniz</li>
+      <li>Çeviri önbelleği: aynı kelimeyi yeniden çevirmemek için daha önce çevrilen kelimeler ve çevirileri</li>
       <li>Umay ile düğüm görevindeki ilerlemeniz, seriniz ve ödülleriniz (Umay’ın sesleri uygulamayla birlikte gelir ve cihazınızda çalınır)</li>
-      <li>Ücretsiz deneme ve abonelik durumu, reklam izni tercihiniz</li>
-      <li>Deneme bittikten sonraki günlük ücretsiz yapay zekâ süresi için: kullanım günü, o gün kullanılan süre, ilk kullanımdaki saat dilimi ve sunucudan alınan saatin yerel kaydı</li>
+      <li>30 günlük kullanım süresi kaydı: sürenin hangi sürümle başladığı ve kullanılan süre (bölüm 2’deki “Kullanım süresi” açıklamasına bakın)</li>
+      <li>Uygulamanın iç durum kayıtları (ör. ilk kullanım tarihi ve cihazda görülen en ileri saat); geliştiriciye gönderilmez</li>
+      <li>Hatırlatma bildirimlerinin zamanını belirlemek için son 30 günlük kullanım bilgileri (uygulamayı kullandığınız saatler, bölümlerde geçirdiğiniz süreler); daha eski olanlar otomatik silinir</li>
       <li>Yedekleme özelliğiyle oluşturduğunuz yedek dosyası: dosya, sizin seçtiğiniz konuma (ör. telefonunuz veya kendi bulut
-        depolamanız) yazılır ve geliştiriciye gönderilmez. API anahtarlarını, deneme ve abonelik bilgisini ve ses dosyalarını içermez. Yedek dosyası uygulama tarafından ayrıca şifrelenmez; bu yüzden onu yalnızca güvendiğiniz bir yerde saklayın.</li>
+        depolamanız) yazılır ve geliştiriciye gönderilmez. Ses dosyalarını ve kullanım süresi kaydını içermez. Yedek dosyası uygulama tarafından
+        ayrıca şifrelenmez; bu yüzden onu yalnızca güvendiğiniz bir yerde saklayın.</li>
     </ul>
-    <p>Cihazınızda Android’in Google hesabı yedeklemesi açıksa, bu veriler Android tarafından Google hesabınıza
-      yedeklenebilir. Bu yedekleme Google’ın kontrolündedir ve cihaz ayarlarınızdan kapatılabilir. Bu sistem yedeği, uygulamanın
-      kendi yedek dosyasından farklıdır: yukarıdaki verilerin Android’in yedekleme kurallarına uyan kısmı (ör. ses kayıtları) bu sistem yedeğine girebilir. API anahtarlarınız ise Android’in Google hesabı yedeğine ve cihazdan cihaza aktarıma dahil edilmez; yeni bir cihazda anahtarınızı yeniden girmeniz gerekir. Günlük ücretsiz süre kaydı, uygulama yeniden kurulduğunda sürenin sıfırlanmaması için bu sistem yedeğine dahil edilebilir; saat doğrulamasında kullanılan cihaz içi zaman çapası ise yedeğe ve cihazdan cihaza aktarıma dahil edilmez.</p>
+    <p>Cihazınızda Android’in Google hesabı yedeklemesi açıksa, bu verilerin Android’in yedekleme kurallarına uyan kısmı Android tarafından
+      Google hesabınıza yedeklenebilir. Bu yedekleme Google’ın kontrolündedir ve cihaz ayarlarınızdan kapatılabilir; uygulamanın kendi yedek
+      dosyasından farklıdır. Kullanım süresi kaydı, uygulama yeniden kurulduğunda sürenin sıfırlanmaması için bu sistem yedeğine dahil edilebilir.</p>
 
-    <h2>2. Üçüncü taraf hizmetlere gönderilen veriler</h2>
-    <p>Aşağıdaki özellikler çalışmak için ilgili hizmete veri gönderir. Uygulama bu verileri, sizin başlattığınız işlem için ilgili
-      hizmete gönderir; geliştirici bu verileri kendi sistemlerinde görmez ve saklamaz. Veriler ilgili hizmetin kendi gizlilik politikasına
-      ve saklama sürelerine tabidir. Bu hizmetlerin sunucuları yurt dışındadır. İstekler, sizin başlattığınız
-      işlem sonucunda doğrudan cihazınızdan ilgili hizmete gönderilir; Groq’ta sizin girdiğiniz API anahtarı kullanılır.</p>
-
-    <h3>Groq (yapay zekâ)</h3>
-    <p>Cümle analizi, kelime keşfi ve benzeri özelliklerde analiz edilecek metin; okuma ekranında çevirmek istediğiniz cümleler; konuşma ve gölge pratiğinde ses kaydınız
-      (yazıya dökülmesi için) ve seslendirme özelliğinde seslendirilecek metin, <strong>sizin girdiğiniz API anahtarıyla</strong>
-      Groq’a gönderilir. Groq’un yayımladığı bilgilere göre Groq varsayılan olarak bu istekleri saklamaz; yalnızca hata giderme veya kötüye kullanım incelemesi gibi
-      durumlarda girdileri ve çıktıları geçici olarak, en fazla 30 gün kaydedebilir (yasal bir zorunluluk daha uzun saklamayı gerektirmedikçe). Groq ayrıca hizmeti ölçmek için istek sayısı gibi kullanım bilgilerini tutar; bu bilgiler gönderdiğiniz metni veya yanıtları içermez. Deneme süresi bittikten sonra, Premium olmayan kullanıcılarda günlük ücretsiz yapay zekâ süresinin doğru hesaplanması için, bu özelliklerden biri açıldığında Groq sunucusuna kısa bir istek gönderilerek yalnızca güncel saat bilgisi alınabilir. Bu istek metin veya ses gibi herhangi bir içerik taşımaz; saat önce anahtarsız istenir, alınamazsa API anahtarınızla Groq’un model listesi sorgulanır ve yanıttan yalnızca saat bilgisi kullanılır. Her internet bağlantısında olduğu gibi IP adresiniz ve bağlantıya ilişkin teknik bilgiler Groq’a ulaşır ve Groq’un kendi koşullarına göre işlenir. Kesin saklama koşulları Groq hesabınızın ayarlarına ve Groq’un yürürlükteki koşullarına bağlıdır; geliştirici bunları kontrol etmez. Yapay zekâ özelliklerine hassas veya paylaşmak istemediğiniz kişisel bilgiler göndermemenizi öneririz.
-      <a href="https://groq.com/privacy-policy/">Groq Gizlilik Politikası</a></p>
-
-    <h3>Android metinden sese (seslendirme)</h3>
-    <p>Telefonun okuma sesini kullanan seslendirmelerde metin, cihazınızda seçili olan metinden sese motoruna (ör. Google’ın
-      Konuşma Hizmetleri) iletilir. Bu motorun metni yalnızca cihazda mı yoksa çevrim içi mi işlediği, seçtiğiniz motora ve
-      cihaz ayarlarınıza bağlıdır; motor başka bir sağlayıcıya aitse o sağlayıcının gizlilik koşulları uygulanır.</p>
+    <h2>2. Kullanım süresi ve üçüncü taraf hizmetler</h2>
+    <h3>Kullanım süresi</h3>
+    <p>Uygulamanın bu sürümü, ilk açılıştan itibaren 30 gün kullanılabilir. Süre yalnızca cihazınızda, uygulamanın kendi kaydıyla hesaplanır;
+      bunun için hiçbir sunucuya bağlanılmaz ve geliştiriciye bilgi gönderilmez. Süre dolduğunda okuyucu (PDF, e-kitap, metin), kartlar,
+      kelime oyunu, okuma pratiği, ses kayıtları ve Umay ile düğüm görevi kilitlenir; kelime listeniz (kelime ekleme ve çeviri dahil),
+      istatistikler, sıralama, ayarlar ve yedekleme/geri yükleme açık kalır ve <strong>hiçbir veri silinmez</strong>.
+      Kullanım süresini yenileyen bir sürüm yayımlandığında, o güncellemeyi yükleyip açtığınızda süre yeniden başlar. Yedekten geri yükleme kullanım süresini değiştirmez.</p>
 
     <h3>Google ML Kit (cihaz içi çeviri)</h3>
-    <p>Dokunduğunuz kelimeler (ve Groq anahtarınız yoksa tüm çeviriler) cihazınızda ML Kit ile çevrilir. Dil modelleri Google’dan indirilir; çeviri işlemi cihazınızda yapılır ve çevrilen metin cihazdan çıkmaz.
-      ML Kit, hizmeti işletmek ve kullanımı ölçmek için cihaz ve uygulama bilgileri, performans ve tanı ölçümleri ile seçilen kaynak ve hedef dil gibi sınırlı teknik bilgileri Google’a gönderebilir.
-      <a href="https://developers.google.com/ml-kit/terms">ML Kit Koşulları</a></p>
-
-    <h3>YouTube</h3>
-    <p>Gölge pratiğinde videolar uygulama içindeki gömülü YouTube oynatıcısında oynatılır. Bu sırada YouTube ve Google, IP adresiniz
-      ve izlenen video gibi bilgileri kendi koşullarına göre işleyebilir.
-      <a href="https://www.youtube.com/t/terms">YouTube Hizmet Şartları</a> ·
+    <p>Dokunduğunuz kelimeler cihazınızda ML Kit ile çevrilir. Dil modelleri (dil başına yaklaşık 30 MB) Google’dan indirilir; çeviri işlemi
+      cihazınızda yapılır ve çevrilen metin cihazdan çıkmaz. Eksik dil modelleri Wi-Fi bağlantısında arka planda indirilebilir. ML Kit, hizmeti işletmek ve kullanımı ölçmek için cihaz ve uygulama bilgileri,
+      performans ve tanı ölçümleri ile seçilen kaynak ve hedef dil gibi sınırlı teknik bilgileri Google’a gönderebilir. Model indirirken,
+      her internet bağlantısında olduğu gibi IP adresiniz Google’a ulaşır.
+      <a href="https://developers.google.com/ml-kit/terms">ML Kit Koşulları</a> ·
       <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a></p>
 
-    <h3>Google AdMob (reklamlar)</h3>
-    <p>Reklamlar yalnızca ücretsiz deneme süresi bittikten sonra ve aboneliğiniz yoksa ana ekranda gösterilir; deneme süresi
-      boyunca ve abonelerde uygulama reklam talebinde bulunmaz. Reklamlar gösterildiğinde Google AdMob; reklam kimliği gibi cihaz
-      tanımlayıcıları, cihaz bilgileri, yaklaşık konum (IP adresi), reklam etkileşimleri ve tanı verileri gibi verileri
-      reklam gösterimi, ölçümü ve dolandırıcılığı önleme amacıyla işleyebilir.
-      Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre’de reklamlardan önce Google’ın izin ekranıyla izniniz istenir;
-      tercihinizi uygulamanın Ayarlar ekranındaki <em>Reklam gizlilik seçenekleri</em> ile istediğiniz zaman değiştirebilirsiniz.
-      Kişiselleştirilmiş reklamları cihazınızın
-      <em>Ayarlar → Google → Reklamlar</em> bölümünden sınırlayabilir veya reklam kimliğinizi silebilirsiniz.
-      <a href="https://policies.google.com/technologies/partner-sites">Google’ın iş ortağı uygulamalarındaki veri kullanımı</a></p>
+    <h3>Android metinden sese (seslendirme)</h3>
+    <p>Telefonun okuma sesini kullanan seslendirmelerde ve ses kaydı oluştururken metin, cihazınızda seçili olan metinden sese motoruna
+      (ör. Google’ın Konuşma Hizmetleri) iletilir. Bu motorun metni yalnızca cihazda mı yoksa çevrim içi mi işlediği, seçtiğiniz motora
+      ve cihaz ayarlarınıza bağlıdır; motor başka bir sağlayıcıya aitse o sağlayıcının gizlilik koşulları uygulanır.</p>
 
-    <h3>Google Play Faturalandırma</h3>
-    <p>Uygulama içi satın alma veya abonelik yaparsanız, ödeme işlemi tamamen Google Play tarafından yürütülür.
-      Kart veya ödeme bilgileriniz geliştiriciyle paylaşılmaz. Uygulama, aboneliğinizin etkin olup olmadığını ve planını
-      cihazınızda Google Play’den sorgular; bunun için Google Play’in sağladığı satın alma kaydını (ör. ürün ve satın alma kimliği)
-      cihazda işler. Bu kayıt geliştiricinin bir sunucusuna gönderilmez; geliştiricinin böyle bir sunucusu yoktur. Google Play, siparişe
-      ilişkin bilgileri (ör. sipariş numarası, ürün, ülke) kendi koşulları kapsamında Play Console’da geliştiriciye de gösterir.
+    <h3>Google Play</h3>
+    <p>Uygulama Google Play üzerinden dağıtılır. Google Play, indirme ve güncelleme işlemlerini kendi koşulları kapsamında yürütür ve
+      geliştiriciye toplu istatistikler ile (teşhis verisi paylaşımı açık cihazlardan) kilitlenme raporları sunar. Uygulamanın bu sürümünde
+      reklam, yapay zekâ hizmeti ve uygulama içi satın alma bulunmaz; uygulama Google Play’in ödeme hizmetine bağlanmaz.
       <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a></p>
 
     <h2>3. Bize e-posta gönderdiğinizde</h2>
-    <p>Uygulamadaki <em>Geri bildirim gönder</em> düğmesi
-      cihazınızdaki e-posta uygulamasını açar; uygulamanın kendisi hiçbir veri göndermez.
-      E-postayı gönderirseniz e-posta adresiniz, mesajınız, mesajın altına eklenen teknik bilgiler (uygulama sürümü, cihaz modeli,
-      Android sürümü, uygulama dili) geliştiriciye ulaşır. Bunları göndermeden önce düzenleyebilir veya silebilirsiniz.
-      Bu bilgiler yalnızca size yanıt vermek ve sorunları çözmek için kullanılır. Yazışmalar Gmail hizmeti aracılığıyla
-      saklanır ve Google’ın ilgili hizmet koşullarına tabidir; geliştirici bunları pazarlama veya başka amaçlarla paylaşmaz. Kanuni
-      yükümlülükler saklıdır. E-postalar geliştiricinin Gmail hesabında, yani Google’ın yurt dışındaki sunucularında saklanır ve
-      son yazışma tarihinden itibaren en fazla 2 yıl tutulur. Hukuki bir uyuşmazlık veya kanuni saklama yükümlülüğü varsa ilgili yazışmalar yalnızca gerekli süre boyunca daha uzun saklanabilir. Yazışmalarınızın daha önce silinmesini istediğinizde aynı adrese yazmanız yeterlidir.</p>
-    <p><strong>Yapay zekâ yanıtı bildirimleri:</strong> <em>Yanıtı bildir</em> penceresinden gönderdiğiniz bildirim (seçtiğiniz sebep,
-      bildirdiğiniz yapay zekâ yanıtının metni, varsa açıklamanız, ilgili özellik, uygulama sürümü ve dili) uygulamanın içinden, şifreli
-      bağlantıyla geliştiricinin Google hesabındaki bir Google E-Tablolar dosyasına (Google Apps Script aracılığıyla) iletilir. Bildirimle
-      birlikte e-posta adresiniz, adınız veya cihaz kimliğiniz gönderilmez; Google, isteği işlerken IP adresi gibi teknik bilgileri kendi
-      koşulları kapsamında işleyebilir. Bildirimler yalnızca yapay zekâ içeriğini incelemek, uygunsuz yanıtları önlemek ve özellikleri
-      iyileştirmek için kullanılır ve en fazla 1 yıl saklanır; daha eski bildirimler otomatik silinir. Hukuki bir uyuşmazlık veya kanuni saklama yükümlülüğü varsa ilgili bildirim yalnızca gerekli süre boyunca daha uzun saklanabilir. Açıklama veya yapıştırma alanına adınızı, e-posta adresinizi, telefon numaranızı, sağlık bilgisi gibi kişisel veya özel nitelikli bilgiler yazmayın; yazarsanız bu bilgiler de bildirimle iletilir. Başarılı her bildirime rastgele bir bildirim numarası verilir ve ekranda gösterilir; bu numara cihaz kimliği değildir ve sizi izlemek için kullanılmaz. Bildirim gönderilemezse e-postayla gönderme seçeneği sunulur.</p>
+    <p>Destek adresimiz Google Play’deki uygulama sayfasında ve bu sayfada yer alır; uygulamanın içinde geri bildirim gönderen bir özellik yoktur.
+      Bize e-posta gönderirseniz e-posta adresiniz, adınız (e-posta hesabınızda görünüyorsa) ve mesajınızda yazdıklarınız geliştiriciye ulaşır.
+      Lütfen parola veya özel belge gibi gereksiz kişisel bilgiler göndermeyin. Bu bilgiler yalnızca size yanıt vermek ve sorunları çözmek için
+      kullanılır; geliştirici bunları pazarlama veya başka amaçlarla paylaşmaz. Kanuni yükümlülükler saklıdır. E-postalar geliştiricinin
+      Gmail hesabında, yani Google’ın yurt dışındaki sunucularında saklanır ve son yazışma tarihinden itibaren en fazla 2 yıl tutulur.
+      Hukuki bir uyuşmazlık veya kanuni saklama yükümlülüğü varsa ilgili yazışmalar yalnızca gerekli süre boyunca daha uzun saklanabilir.
+      Yazışmalarınızın daha önce silinmesini istediğinizde aynı adrese yazmanız yeterlidir.</p>
 
     <h2>4. Hukuki sebepler ve yurt dışına aktarım</h2>
-    <p><strong>Toplama yöntemi:</strong> Kişisel verileriniz; uygulamaya yazdığınız veya eklediğiniz içerikler, başlattığınız ses
-      kayıtları ve kullandığınız özellikler, bu özelliklerin bağlandığı üçüncü taraf hizmetler (bölüm 2), Google Play satın alma
-      altyapısı ve bize gönderdiğiniz e-postalar aracılığıyla, otomatik veya kısmen otomatik yollarla elde edilir. Yalnızca
-      cihazınızda kalan veriler geliştiriciye aktarılmaz.</p>
+    <p>Google; ML Kit ve Google Play kapsamında işlediği veriler için kendi koşullarına tabi bağımsız veri sorumlusudur.</p>
+    <p><strong>Toplama yöntemi:</strong> Kişisel verileriniz; bize gönderdiğiniz e-postalar ve uygulamanın kullandığı Google hizmetleri
+      (bölüm 2) aracılığıyla, otomatik veya kısmen otomatik yollarla elde edilir. Yalnızca cihazınızda kalan veriler geliştiriciye aktarılmaz.</p>
     <div class="tw"><table>
       <tr><th>İşleme</th><th>Amaç</th><th>Hukuki sebep (KVKK)</th><th>Nereye</th></tr>
       <tr><td data-label="İşleme">Destek e-postaları</td><td data-label="Amaç">Size yanıt vermek, sorunları çözmek</td><td data-label="Hukuki sebep (KVKK)">Md. 5/2-f: meşru menfaat (sizin başlattığınız iletişime yanıt verilmesi)</td><td data-label="Nereye">Google (Gmail), yurt dışı</td></tr>
-      <tr><td data-label="İşleme">Yapay zekâ yanıtı bildirimleri</td><td data-label="Amaç">Bildirimi incelemek, uygunsuz yanıtları önlemek, özellikleri iyileştirmek</td><td data-label="Hukuki sebep (KVKK)">Md. 5/2-f: meşru menfaat (sizin başlattığınız bildirimin incelenmesi)</td><td data-label="Nereye">Google (Apps Script / E-Tablolar), yurt dışı</td></tr>
-      <tr><td data-label="İşleme">Reklamlar (yalnızca deneme bittikten sonra, abone olmayanlarda)</td><td data-label="Amaç">Reklam gösterimi, ölçümü, dolandırıcılığı önleme</td><td data-label="Hukuki sebep (KVKK)">Google, kendi koşulları kapsamında veri sorumlusu olarak işler; AEA, Birleşik Krallık ve İsviçre’de Google’ın izin ekranıyla izniniz alınır</td><td data-label="Nereye">Google AdMob, yurt dışı</td></tr>
-      <tr><td data-label="İşleme">Groq’a gönderilen metin ve ses</td><td data-label="Amaç">Cümle analizi, kelime keşfi, konuşma ve gölge pratiği, cümle çevirisi</td><td data-label="Hukuki sebep (KVKK)">Md. 5/2-c: istediğiniz özelliğin sunulması (Kullanım Koşulları); istek sizin anahtarınızla doğrudan cihazınızdan gönderilir</td><td data-label="Nereye">Groq, yurt dışı</td></tr>
       <tr><td data-label="İşleme">ML Kit teknik verileri</td><td data-label="Amaç">Cihaz içi çeviri hizmetinin işletilmesi, dil modellerinin indirilmesi</td><td data-label="Hukuki sebep (KVKK)">Google, ML Kit koşulları kapsamında işler</td><td data-label="Nereye">Google, yurt dışı</td></tr>
-      <tr><td data-label="İşleme">YouTube oynatıcısı</td><td data-label="Amaç">Gölge pratiğinde video oynatma</td><td data-label="Hukuki sebep (KVKK)">Google/YouTube, kendi koşulları kapsamında veri sorumlusu olarak işler</td><td data-label="Nereye">Google, yurt dışı</td></tr>
-      <tr><td data-label="İşleme">Abonelik ödemeleri ve doğrulama</td><td data-label="Amaç">Satın alma; aboneliğin etkin olduğunun doğrulanması</td><td data-label="Hukuki sebep (KVKK)">Ödeme altyapısı Google Play tarafından kendi koşulları kapsamında yürütülür</td><td data-label="Nereye">Google, yurt dışı</td></tr>
+      <tr><td data-label="İşleme">Google Play istatistikleri ve kilitlenme raporları</td><td data-label="Amaç">Uygulamanın dağıtımı, hataların giderilmesi</td><td data-label="Hukuki sebep (KVKK)">Google, kendi koşulları kapsamında işler. Geliştiricinin Play Console’daki raporları görmesi: Md. 5/2-f, meşru menfaat (hataların giderilmesi)</td><td data-label="Nereye">Google, yurt dışı</td></tr>
     </table></div>
     <p>Cihazınızda saklanan veriler (bölüm 1) geliştiriciye gönderilmez ve uygulamayı kaldırana ya da verileri silene kadar cihazınızda kalır.</p>
 
     <h2>5. Uygulama izinleri</h2>
     <ul>
-      <li><strong>Mikrofon:</strong> Yalnızca siz bir kayıt başlattığınızda kullanılır (okuma, konuşma ve gölge pratiği).
-        Kayıtlar cihazınızda saklanır; ses tanıma gerektiren özelliklerde yukarıda belirtildiği gibi Groq’a gönderilir.</li>
-      <li><strong>İnternet ve ağ durumu:</strong> Çeviri, analiz ve reklamlar için ve çevrimdışı moda geçmek için kullanılır.</li>
-      <li><strong>Bildirimler:</strong> Umay’ın hatırlatmaları dahil, hatırlatma ve bilgilendirme bildirimleri göstermek için kullanılır. Hatırlatmaların zamanı ve içeriği, cihazınızdaki son 30 günlük kullanım bilgilerine (uygulamayı kullandığınız saatler, özelliklerde geçirdiğiniz süreler) göre yalnızca cihazınızda belirlenir; bu bilgiler cihazdan gönderilmez ve daha eski olanlar otomatik silinir.
-        Bildirimler cihazınızda oluşturulur; cihaz ayarlarından kapatılabilir.</li>
+      <li><strong>Mikrofon:</strong> Yalnızca okuma pratiğinde siz bir kayıt başlattığınızda kullanılır. Kayıtlar cihazınızda saklanır ve hiçbir yere gönderilmez.</li>
+      <li><strong>İnternet ve ağ durumu:</strong> Çeviri dil modellerini indirmek ve internet olmadığında çevrimdışı çalışmaya geçmek için kullanılır.</li>
+      <li><strong>Bildirimler:</strong> Umay’ın hatırlatmaları dahil, hatırlatma ve bilgilendirme bildirimleri göstermek için kullanılır.
+        Bildirimlerin zamanı ve içeriği yalnızca cihazınızda belirlenir; cihaz ayarlarından kapatılabilir.</li>
+      <li><strong>Arka plan işleri (uyanık tutma, açılışta başlatma, ön plan hizmeti):</strong> Hatırlatmaları zamanında göstermek ve dil modellerini arka planda indirmek için kullanılır.</li>
+      <li><strong>Google Play ödeme izni:</strong> Uygulamanın kullandığı bir kütüphane nedeniyle izin listesinde görünebilir; bu sürümde kullanılmaz.</li>
     </ul>
 
     <h2>6. Çocuklar</h2>
-    <p>Uygulama yalnızca 18 yaş ve üzeri kullanıcılar içindir; 18 yaşın altındaki kişilere yönelik değildir ve bilerek bu yaş grubundan kişisel veri toplanmaz.
-      Yapay zekâ özellikleri için gereken Groq API anahtarı, Groq’un kendi koşullarına tabidir. Bu koşullar gereği yapay zekâ özellikleri yalnızca 18 yaş ve üzeri kullanıcılar içindir; uygulama bu özellikleri açmadan önce yaş onayı ister ve onay verilmeden Groq’a hiçbir istek göndermez. Onay bilgisi yalnızca cihazınızda tutulur.</p>
+    <p>Uygulama yalnızca 18 yaş ve üzeri kullanıcılar içindir; 18 yaşın altındaki kişilere yönelik değildir ve bilerek bu yaş grubundan kişisel veri toplanmaz.</p>
 
     <h2>7. Verilerinizi silme</h2>
     <ul>
       <li>Cihazınızdaki tüm uygulama verilerini <em>Ayarlar → Uygulamalar → Gordion Lingua → Depolama → Verileri temizle</em>
-        ile veya uygulamayı kaldırarak silebilirsiniz.</li>
-      <li>API anahtarlarınızı uygulamanın Ayarlar ekranından istediğiniz zaman silebilirsiniz.</li>
+        ile veya uygulamayı kaldırarak silebilirsiniz. Bu işlem kelime listenizi ve ilerlemenizi de siler; isterseniz önce yedek alın.</li>
       <li>Bize gönderdiğiniz e-postaların silinmesini <a href="mailto:gordionlingua@gmail.com">gordionlingua@gmail.com</a> adresine yazarak isteyebilirsiniz.</li>
-      <li>Gönderdiğiniz bir yapay zekâ bildiriminin silinmesini, ekranda gösterilen bildirim numarasını aynı adrese yazarak isteyebilirsiniz.</li>
-      <li>Üçüncü taraf hizmetlerin işlediği veriler için ilgili hizmetin kendi silme seçeneklerini kullanabilirsiniz. Cihazınızdaki
-        verileri silmek, daha önce bu hizmetlere gönderilmiş verileri silmez; bu veriler ilgili hizmetin saklama koşullarına tabidir.</li>
+      <li>Google’ın işlediği veriler için Google’ın kendi silme seçeneklerini kullanabilirsiniz. Cihazınızdaki verileri silmek, daha önce
+        Google’a gönderilmiş teknik verileri silmez.</li>
     </ul>
 
     <h2>8. Güvenlik</h2>
-    <p>Geliştirici kendi barındırdığı bir sunucu kullanmaz; yapay zekâ yanıtı bildirimleri Google altyapısında, yalnızca geliştiricinin erişebildiği özel bir tabloda tutulur ve bir yıldan eski olanlar otomatik silinir. Uygulamanın üçüncü taraf hizmetlerle iletişimi şifreli bağlantı (HTTPS)
-      üzerinden yapılır. Uygulama verileri ve API anahtarları, Android’in diğer uygulamaların erişimine kapalı özel uygulama depolama
-      alanında tutulur. API anahtarları uygulama kayıtlarına (log) yazılmaz; uygulamanın kendi yedek dosyasına ve Android’in sistem yedeğine eklenmez.</p>
+    <p>Geliştirici kendi barındırdığı bir sunucu kullanmaz. Uygulamanın internet bağlantıları şifreli bağlantı (HTTPS) üzerinden yapılır.
+      Uygulama verileri, Android’in diğer uygulamaların erişimine kapalı özel uygulama depolama alanında tutulur.</p>
 
     <h2>9. Haklarınız</h2>
-    <p>KVKK’nın 11. maddesinde sayılan haklarınızı (bilgi isteme, düzeltme, silme, itiraz vb.) veya Türkiye dışında
-      yaşıyorsanız AB Genel Veri Koruma Tüzüğü (GDPR) gibi diğer mevzuattan doğan benzer haklarınızı kullanmak için
-      <a href="mailto:gordionlingua@gmail.com">gordionlingua@gmail.com</a> adresine yazabilirsiniz. Başvurular KVKK’nın 13. maddesi
-      uyarınca en geç 30 gün içinde yanıtlanır. Kişisel Verileri Koruma Kurulu’na şikâyet hakkınız saklıdır. Talebin size ait olduğunu doğrulamak için ek bilgi istenebilir.
-      Geliştirici; kelime listelerinizin, ilerlemenizin ve eklediğiniz içeriklerin bir kopyasını tutmaz. Destek yazışmaları, yapay zekâ bildirimleri ve
-      Google Play ile AdMob’un geliştiriciye sunduğu raporlar bu politikada açıklanan kapsamda işlenir. Cihazınızda tutulan verilerle
-      ilgili talepler bu verileri silerek doğrudan sizin tarafınızdan da yerine getirilebilir.</p>
+    <p>KVKK’nın 11. maddesinde sayılan haklarınızı (bilgi isteme, düzeltme, silme, itiraz vb.) veya Türkiye dışında yaşıyorsanız AB Genel Veri
+      Koruma Tüzüğü (GDPR) gibi diğer mevzuattan doğan benzer haklarınızı kullanmak için
+      <a href="mailto:gordionlingua@gmail.com">gordionlingua@gmail.com</a> adresine yazabilirsiniz. Başvurular KVKK’nın 13. maddesi uyarınca
+      en geç 30 gün içinde yanıtlanır. Kişisel Verileri Koruma Kurulu’na veya bulunduğunuz ülkenin yetkili makamına şikâyet hakkınız saklıdır. Talebin size ait olduğunu doğrulamak için
+      ek bilgi istenebilir. Geliştirici; kelime listelerinizin, ilerlemenizin ve eklediğiniz içeriklerin bir kopyasını tutmaz. Cihazınızda
+      tutulan verilerle ilgili talepler bu verileri silerek doğrudan sizin tarafınızdan da yerine getirilebilir.</p>
 
     <h2>10. Değişiklikler</h2>
-    <p>Bu politika güncellenebilir. Güncel sürüm her zaman bu sayfada yayımlanır ve yürürlük tarihi yukarıda belirtilir.</p>
+    <p>Bu politika güncellenebilir. Uygulamanın ileriki bir sürümüne yeni bir hizmet (ör. yapay zekâ, reklam veya abonelik) eklenirse, bu politika
+      o sürüm yayımlanmadan önce güncellenir. Güncel sürüm her zaman bu sayfada yayımlanır ve yürürlük tarihi yukarıda belirtilir.</p>
 
     <h2>11. İletişim</h2>
     <p>Gordion Lingua — <a href="mailto:gordionlingua@gmail.com">gordionlingua@gmail.com</a></p>
@@ -230,164 +195,131 @@
 
   <!-- ═══════════════════════════ ENGLISH ═══════════════════════════ -->
   <article id="en" lang="en">
-    <h1>Privacy Policy (KVKK Information Notice)</h1>
-    <p class="date">Effective date: October 30, 2026</p>
+    <h1>Privacy Policy</h1>
+    <p class="date">Effective date: December 13, 2026</p>
 
-    <p>This policy explains how the <strong>Gordion Lingua</strong> Android app (“the App”) handles data.
+    <p>This policy explains what data the <strong>Gordion Lingua</strong> Android app (“App”) processes and how.
       The App is developed by independent developer Mehmet Ali Canyurt under the developer name <strong>Gordion Lingua</strong>.
-      Under Turkey’s Personal Data Protection Law No. 6698 (KVKK), the data controller is Mehmet Ali Canyurt;
+      For the purposes of Turkey’s Personal Data Protection Law No. 6698 (KVKK), the data controller is Mehmet Ali Canyurt;
       contact: <a href="mailto:gordionlingua@gmail.com">gordionlingua@gmail.com</a>.</p>
 
     <div class="summary">
-      <strong>In short:</strong> The App has no sign-up or user accounts, and the developer does not run a server that collects your data.
-      Your words, progress and settings are stored on your device. Some features — such as translation, analysis and speech recognition —
-      send the relevant text or audio to the third-party services listed below, and only when you use them.
-      The developer does not host its own server. Information about you reaches the developer directly only if you
-      email us or report an AI response (section 3). Apart from that, in Google Play Console the developer can see download, sales and subscription reports, and the
-      crash and “app not responding” reports that Android sends from devices with diagnostics sharing turned on (e.g. device model,
-      Android and app version, error log). In AdMob the developer can see ad impression and revenue statistics. The scope of these
-      reports is set by Google’s terms; the developer uses them only to improve the App and fix errors.
+      <strong>In short:</strong> The App has no sign-up or account, and the developer has no server that collects your data.
+      Your words, progress, recordings and settings are stored on your device. This version of the App has
+      <strong>no AI features, no ads and no in-app purchases</strong>. Word translation is done on your device with Google ML Kit;
+      the language models are downloaded from Google for this. Information about you reaches the developer directly only if you
+      email us (section 3). Apart from that, the developer can see download statistics in Google Play Console and the crash and
+      “app not responding” reports that Android sends from devices with diagnostic data sharing turned on (e.g. device model,
+      Android and app version, error log). The scope of these reports is set by Google’s terms; the developer uses them only to
+      improve the App and fix bugs.
     </div>
 
     <h2>1. Data stored on your device</h2>
-    <p>The following data stays on your device and is not sent to the developer:</p>
+    <p>The following data is kept only on your device and is not sent to the developer:</p>
     <ul>
-      <li>Saved words, flashcards, review history and statistics</li>
+      <li>Words you save, flashcards, review history and statistics</li>
       <li>App settings, language preferences and reading progress</li>
-      <li>The Groq API key you enter (in the App’s private storage, which other apps cannot access)</li>
-      <li>Audio recordings you create in the App</li>
-      <li>Translation cache: words and sentences you translated before, with their translations, so the same text is not translated again</li>
-      <li>PDF and e-book files you open in the App (files are not uploaded to any server)</li>
-      <li>Your progress, streak and rewards in Umay’s knot quest (Umay’s voice lines ship with the App and play on your device)</li>
-      <li>Free trial and subscription status, and your ad consent choice</li>
-      <li>For the daily free AI time after the trial: the usage day, the time used that day, the time zone at first use, and a local record of the time obtained from the server</li>
-      <li>Backup files you create with the backup feature: the file is written to a location you choose (e.g. your phone or your own
-        cloud storage) and is not sent to the developer. It does not contain API keys, trial or subscription data, or audio files. The backup file is not encrypted by the App, so keep it only in a place you trust.</li>
+      <li>PDF and e-book files you open in the App and texts you paste (they are not uploaded to any server)</li>
+      <li>Audio recordings: sentence and paragraph recordings you create with the phone’s reading voice, and your own voice recorded with the microphone in reading practice</li>
+      <li>Translation cache: previously translated words and their translations, so they don’t need to be translated again</li>
+      <li>Your progress, streak and rewards in the knot quest with Umay (Umay’s voice clips ship with the App and play on your device)</li>
+      <li>The 30-day usage period record: which version started the period and how much of it has been used (see “Usage period” in section 2)</li>
+      <li>The App’s internal status records (e.g. first-use date and the latest time seen on the device); not sent to the developer</li>
+      <li>Usage information from the last 30 days (the hours you use the App and time spent in each section), used to choose when to show reminder notifications; older entries are deleted automatically</li>
+      <li>Backup files you create with the backup feature: the file is written to a location you choose (e.g. your phone or your own cloud
+        storage) and is not sent to the developer. It does not contain audio files or the usage period record. The App does not encrypt the
+        backup file, so keep it somewhere you trust.</li>
     </ul>
-    <p>If Android’s Google account backup is enabled on your device, Android may back up this data to your Google account.
-      That backup is controlled by Google and can be turned off in your device settings. This system backup is different from the
-      App’s own backup file: the part of the data above that meets Android’s backup rules (e.g. audio recordings) may be included in it. Your API keys, however, are excluded from Android’s Google account backup and from device-to-device transfer; on a new device you need to enter your key again. The daily free time record may be included in this system backup so that the time is not reset when the App is reinstalled; the on-device time anchor used for clock verification, however, is excluded from the backup and from device-to-device transfer.</p>
+    <p>If Android’s Google account backup is turned on on your device, the part of this data allowed by Android’s backup rules may be backed up
+      by Android to your Google account. This backup is controlled by Google and can be turned off in your device settings; it is separate
+      from the App’s own backup file. The usage period record may be included in this system backup so that the period is not reset when
+      the App is reinstalled.</p>
 
-    <h2>2. Data sent to third-party services</h2>
-    <p>The features below send data to the relevant service in order to work. The App sends this data to the relevant service for
-      the action you start; the developer does not see or store it on its own systems. The data is subject to each service’s own
-      privacy policy and retention periods. These services’ servers are located outside Turkey. Requests are sent
-      directly from your device to the service when you start an action; for Groq, the API key you entered is used.</p>
-
-    <h3>Groq (AI)</h3>
-    <p>Text you analyze (sentence analysis, word discovery and similar features), sentences you translate in the reader, your voice recordings in speaking and shadowing
-      practice (for transcription) and text to be read aloud are sent to Groq <strong>using the API key you provide</strong>.
-      According to Groq’s published information, by default Groq does not retain these requests; only in cases such as troubleshooting or abuse investigations may it
-      temporarily log inputs and outputs, for up to 30 days (unless the law requires longer retention). Groq also keeps usage information, such as request counts, to measure the service; this information does not include the text you send or the responses. After the trial, for users without Premium, the App may send a short request to Groq’s server when one of these features is opened, only to obtain the current time so that the daily free AI time is calculated correctly. This request carries no content such as text or audio; the time is first requested without a key and, if that fails, Groq’s model list is queried with your API key and only the time is used from the response. As with any internet connection, your IP address and technical connection information reach Groq and are processed under Groq’s own terms. The exact retention terms depend on your Groq account settings and Groq’s current terms; the developer does not control them. We recommend not sending sensitive or personal information you do not want to share to the AI features.
-      <a href="https://groq.com/privacy-policy/">Groq Privacy Policy</a></p>
-
-    <h3>Android text-to-speech</h3>
-    <p>For speech that uses the phone’s reading voice, the text is passed to the text-to-speech engine selected on your device
-      (e.g. Google’s Speech Services). Whether that engine processes the text only on the device or online depends on the engine
-      you chose and your device settings; if the engine belongs to another provider, that provider’s privacy terms apply.</p>
+    <h2>2. Usage period and third-party services</h2>
+    <h3>Usage period</h3>
+    <p>This version of the App can be used for 30 days from first launch. The period is calculated only on your device, from the App’s own
+      record; no server is contacted and nothing is sent to the developer. When the period ends, the reader (PDF, e-book, text), flashcards,
+      the word game, reading practice, audio recordings and the knot quest with Umay are locked; your word list (including adding and
+      translating words), statistics, leaderboard, settings and backup/restore remain available, and <strong>no data is deleted</strong>.
+      When a version that renews the usage period is published, the period restarts once you install and open that update. Restoring a backup does not change the usage period.</p>
 
     <h3>Google ML Kit (on-device translation)</h3>
-    <p>Words you tap (and, if you have no Groq key, all translations) are translated on your device with ML Kit. Language models are downloaded from Google; translation itself runs on your device and the translated
-      text does not leave it. ML Kit may send Google limited technical information such as device and app information, performance and diagnostic metrics, and the selected source and target languages to operate the service and measure usage.
-      <a href="https://developers.google.com/ml-kit/terms">ML Kit Terms</a></p>
-
-    <h3>YouTube</h3>
-    <p>Videos in shadowing practice are played in an embedded YouTube player inside the App. YouTube and Google may process
-      information such as your IP address and the video watched under their own terms.
-      <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> ·
+    <p>Words you tap are translated on your device with ML Kit. Language models (about 30 MB per language) are downloaded from Google;
+      translation happens on your device and the translated text does not leave it. Missing language models may be downloaded in the background over Wi-Fi. To operate the service and measure usage, ML Kit may
+      send Google limited technical information such as device and app information, performance and diagnostic metrics, and the selected
+      source and target languages. As with any internet connection, your IP address reaches Google when a model is downloaded.
+      <a href="https://developers.google.com/ml-kit/terms">ML Kit Terms</a> ·
       <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p>
 
-    <h3>Google AdMob (ads)</h3>
-    <p>Ads are shown on the home screen only after the free trial ends and only if you do not have a subscription; during the
-      trial and for subscribers the App does not request ads. When ads are shown, Google AdMob may process data such as device
-      identifiers (e.g. the advertising ID), device information, approximate location (IP address), ad interactions and
-      diagnostics to serve and measure ads and prevent fraud.
-      In the European Economic Area, the United Kingdom and Switzerland your consent is requested through Google’s consent form
-      before ads are shown; you can change your choice at any time via <em>Ad privacy options</em> in the App’s Settings.
-      You can limit personalized ads or delete your advertising ID in your device’s
-      <em>Settings → Google → Ads</em>.
-      <a href="https://policies.google.com/technologies/partner-sites">How Google uses data from partner apps</a></p>
+    <h3>Android text-to-speech</h3>
+    <p>When the App reads aloud with the phone’s voice or creates an audio recording, the text is passed to the text-to-speech engine selected
+      on your device (e.g. Google’s Speech Services). Whether that engine processes text only on the device or online depends on the engine
+      and your device settings; if it belongs to another provider, that provider’s privacy terms apply.</p>
 
-    <h3>Google Play Billing</h3>
-    <p>If you make an in-app purchase or subscribe, payment is handled entirely by Google Play.
-      Your card or payment details are not shared with the developer. The App checks with Google Play, on your device, whether your
-      subscription is active and which plan you have, processing on the device the purchase record Google Play provides (e.g. product
-      and purchase ID). This record is not sent to any developer server; the developer has no such server. Under its own terms, Google
-      Play also shows the developer order details (e.g. order number, product, country) in Play Console.
+    <h3>Google Play</h3>
+    <p>The App is distributed through Google Play. Google Play handles downloads and updates under its own terms and gives the developer
+      aggregate statistics and crash reports (from devices with diagnostic data sharing turned on). This version of the App has no ads,
+      no AI service and no in-app purchases; the App does not connect to Google Play’s billing service.
       <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p>
 
     <h2>3. When you email us</h2>
-    <p>The <em>Send feedback</em> button in the App opens the email app on
-      your device; the App itself sends no data.
-      If you send the email, your email address, your message, the technical details added below it (app version, device model,
-      Android version, app language) reach the developer. You can edit or delete these before sending.
-      This information is used only to reply to you and fix problems. Correspondence is stored through the Gmail service
-      and is subject to Google’s applicable terms; the developer does not share it for marketing or other purposes. Legal obligations
-      are reserved. Emails are kept in the developer’s Gmail account, i.e. on Google’s servers outside Turkey, for at most 2 years
-      from the date of the last message. If there is a legal dispute or a statutory retention obligation, the relevant correspondence may be kept longer, only for as long as necessary. To have your correspondence deleted sooner, simply write to the same address.</p>
-    <p><strong>AI response reports:</strong> A report you send from the <em>Report response</em> window (the reason you chose, the text of
-      the AI response you report, your optional details, the feature, the app version and language) is sent from within the App, over an
-      encrypted connection, to a Google Sheets file in the developer’s Google account (via Google Apps Script). Your email address, name or
-      device ID are not sent with the report; while handling the request, Google may process technical information such as your IP address
-      under its own terms. Reports are used only to review AI content, prevent inappropriate responses and improve the features, and are
-      kept for at most 1 year; older reports are deleted automatically. If there is a legal dispute or a statutory retention obligation, the relevant report may be kept longer, only for as long as necessary. Do not write personal or sensitive information such as your name, email address, phone number or health details in the details or paste field; if you do, it is sent with the report. Each successful report gets a random report number shown on screen; it is not a device ID and is not used to track you. If a report cannot be sent, you are offered the option to send it by email.</p>
+    <p>Our support address is shown on the App’s Google Play page and on this page; there is no feature inside the App that sends feedback.
+      If you email us, your email address, your name (if shown by your email account) and what you write in the message reach the developer.
+      Please don’t send unnecessary personal information such as passwords or private documents. This information is used only to reply to you
+      and solve problems; the developer does not share it for marketing or other purposes. Legal obligations are reserved. Emails are stored in
+      the developer’s Gmail account, i.e. on Google’s servers outside Turkey, and are kept for at most 2 years from the last message.
+      If there is a legal dispute or a statutory retention obligation, the relevant correspondence may be kept longer, only as long as necessary.
+      To have your correspondence deleted sooner, just write to the same address.</p>
 
     <h2>4. Legal grounds and transfers abroad</h2>
-    <p><strong>How data is collected:</strong> Your personal data is obtained, by automated or partly automated means, through the
-      content you type or add in the App, the recordings you start and the features you use, the third-party services those features
-      connect to (section 2), Google Play’s purchase system and the emails you send us. Data that stays only on your device is not
-      transferred to the developer.</p>
+    <p>For the data it processes in connection with ML Kit and Google Play, Google is an independent data controller under its own terms.</p>
+    <p><strong>How data is collected:</strong> Your personal data is obtained, by automated or partly automated means, through emails you send us
+      and the Google services used by the App (section 2). Data that stays only on your device is not transferred to the developer.</p>
     <div class="tw"><table>
       <tr><th>Processing</th><th>Purpose</th><th>Legal ground (KVKK)</th><th>Where</th></tr>
-      <tr><td data-label="Processing">Support emails</td><td data-label="Purpose">Replying to you, fixing problems</td><td data-label="Legal ground (KVKK)">Art. 5/2-f: legitimate interest (replying to communication you started)</td><td data-label="Where">Google (Gmail), abroad</td></tr>
-      <tr><td data-label="Processing">AI response reports</td><td data-label="Purpose">Reviewing the report, preventing inappropriate responses, improving the features</td><td data-label="Legal ground (KVKK)">Art. 5/2-f: legitimate interest (reviewing a report you started)</td><td data-label="Where">Google (Apps Script / Sheets), abroad</td></tr>
-      <tr><td data-label="Processing">Ads (only after the free trial, for non-subscribers)</td><td data-label="Purpose">Serving and measuring ads, fraud prevention</td><td data-label="Legal ground (KVKK)">Processed by Google as a controller under its own terms; in the EEA, UK and Switzerland your consent is obtained through Google’s consent form</td><td data-label="Where">Google AdMob, abroad</td></tr>
-      <tr><td data-label="Processing">Text and audio sent to Groq</td><td data-label="Purpose">Sentence analysis, word discovery, speaking and shadowing practice, sentence translation</td><td data-label="Legal ground (KVKK)">Art. 5/2-c: providing the feature you request (Terms of Use); sent directly from your device with your key</td><td data-label="Where">Groq, abroad</td></tr>
-      <tr><td data-label="Processing">ML Kit technical data</td><td data-label="Purpose">Operating the on-device translation service, downloading language models</td><td data-label="Legal ground (KVKK)">Processed by Google under the ML Kit terms</td><td data-label="Where">Google, abroad</td></tr>
-      <tr><td data-label="Processing">YouTube player</td><td data-label="Purpose">Playing videos in shadowing practice</td><td data-label="Legal ground (KVKK)">Processed by Google/YouTube as a controller under their own terms</td><td data-label="Where">Google, abroad</td></tr>
-      <tr><td data-label="Processing">Subscription payments and verification</td><td data-label="Purpose">Purchases; verifying that the subscription is active</td><td data-label="Legal ground (KVKK)">The payment system is operated by Google Play under its own terms</td><td data-label="Where">Google, abroad</td></tr>
+      <tr><td data-label="Processing">Support emails</td><td data-label="Purpose">Replying to you, solving problems</td><td data-label="Legal ground (KVKK)">Art. 5/2-f: legitimate interest (replying to communication you started)</td><td data-label="Where">Google (Gmail), abroad</td></tr>
+      <tr><td data-label="Processing">ML Kit technical data</td><td data-label="Purpose">Operating on-device translation, downloading language models</td><td data-label="Legal ground (KVKK)">Processed by Google under the ML Kit terms</td><td data-label="Where">Google, abroad</td></tr>
+      <tr><td data-label="Processing">Google Play statistics and crash reports</td><td data-label="Purpose">Distributing the App, fixing bugs</td><td data-label="Legal ground (KVKK)">Processed by Google under its own terms. The developer viewing reports in Play Console: Art. 5/2-f, legitimate interest (fixing bugs)</td><td data-label="Where">Google, abroad</td></tr>
     </table></div>
-    <p>Data stored on your device (section 1) is not sent to the developer and stays on your device until you delete it or uninstall the App.</p>
+    <p>Data stored on your device (section 1) is not sent to the developer and remains on your device until you uninstall the App or delete the data.</p>
 
     <h2>5. App permissions</h2>
     <ul>
-      <li><strong>Microphone:</strong> Used only when you start a recording (reading, speaking and shadowing practice).
-        Recordings are stored on your device; for features that need speech recognition they are sent to Groq as described above.</li>
-      <li><strong>Internet and network state:</strong> Used for translation, analysis and ads, and to switch to offline mode.</li>
-      <li><strong>Notifications:</strong> Used to show reminders and information, including Umay’s reminders. The timing and content of reminders are determined only on your device, based on usage information from the last 30 days stored on it (the times you use the app and the time you spend in each feature); this information is not sent from the device, and older information is deleted automatically.
-        Notifications are created on your device and can be turned off in device settings.</li>
+      <li><strong>Microphone:</strong> Used only when you start a recording in reading practice. Recordings are stored on your device and are not sent anywhere.</li>
+      <li><strong>Internet and network state:</strong> Used to download translation language models and to switch to offline mode when there is no connection.</li>
+      <li><strong>Notifications:</strong> Used to show reminders and informational notifications, including Umay’s reminders.
+        Their timing and content are determined only on your device; they can be turned off in your device settings.</li>
+      <li><strong>Background work (wake lock, start at boot, foreground service):</strong> Used to show reminders on time and to download language models in the background.</li>
+      <li><strong>Google Play billing permission:</strong> May appear in the permission list because of a library the App uses; it is not used in this version.</li>
     </ul>
 
     <h2>6. Children</h2>
-    <p>The App is intended only for users aged 18 or over; it is not directed at anyone under 18, and we do not knowingly collect personal data from them.
-      The Groq API key needed for AI features is subject to Groq’s own terms. Under those terms, AI features are only for users aged 18 or over; the App asks for age confirmation before turning them on and sends no request to Groq without it. The confirmation is stored only on your device.</p>
+    <p>The App is intended only for users aged 18 and over; it is not directed at people under 18, and personal data is not knowingly collected from this age group.</p>
 
     <h2>7. Deleting your data</h2>
     <ul>
-      <li>You can delete all app data on your device via <em>Settings → Apps → Gordion Lingua → Storage → Clear data</em>,
-        or by uninstalling the App.</li>
-      <li>You can remove your API keys at any time from the App’s Settings screen.</li>
-      <li>To have emails you sent us deleted, write to <a href="mailto:gordionlingua@gmail.com">gordionlingua@gmail.com</a>.</li>
-      <li>To have an AI response report deleted, send the report number shown on screen to the same address.</li>
-      <li>For data processed by third-party services, use that service’s own deletion options. Deleting data on your device does
-        not delete data previously sent to these services; that data is subject to each service’s retention terms.</li>
+      <li>You can delete all App data on your device with <em>Settings → Apps → Gordion Lingua → Storage → Clear data</em>
+        or by uninstalling the App. This also deletes your word list and progress; make a backup first if you want to keep them.</li>
+      <li>You can ask for emails you sent us to be deleted by writing to <a href="mailto:gordionlingua@gmail.com">gordionlingua@gmail.com</a>.</li>
+      <li>For data processed by Google, you can use Google’s own deletion options. Deleting data on your device does not delete technical
+        data already sent to Google.</li>
     </ul>
 
     <h2>8. Security</h2>
-    <p>The developer does not use a self-hosted server; AI response reports are kept on Google’s infrastructure in a private sheet that only the developer can access, and reports older than one year are deleted automatically. The App communicates with third-party services over encrypted
-      connections (HTTPS). App data and API keys are kept in Android’s private app storage, which other apps cannot access. API keys
-      are not written to app logs and are not included in the App’s own backup file or in Android’s system backup.</p>
+    <p>The developer does not use a self-hosted server. The App’s internet connections use encrypted connections (HTTPS).
+      App data is kept in Android’s private app storage, which other apps cannot access.</p>
 
     <h2>9. Your rights</h2>
-    <p>To exercise your rights under Article 11 of the KVKK (information, correction, deletion, objection, etc.) or similar rights
-      under other laws such as the EU GDPR, write to <a href="mailto:gordionlingua@gmail.com">gordionlingua@gmail.com</a>.
-      Requests are answered within 30 days at the latest under Article 13 of the KVKK. Your right to complain to the Turkish
-      Personal Data Protection Board or your local data protection authority is reserved. Additional information may be requested to verify that the request is yours. The developer does not keep a copy of your word lists, progress or the content you add.
-      Support correspondence, AI response reports and the reports Google Play and AdMob provide to the developer are processed as described in this policy.
-      Requests about data stored on your device can also be fulfilled directly by deleting that data.</p>
+    <p>To exercise your rights under Article 11 of the KVKK (to request information, correction, deletion, to object, etc.) or, if you live
+      outside Turkey, similar rights under other laws such as the EU GDPR, write to
+      <a href="mailto:gordionlingua@gmail.com">gordionlingua@gmail.com</a>. Requests are answered within 30 days at the latest under
+      Article 13 of the KVKK. You may also complain to the Turkish Personal Data Protection Authority or your local authority. Additional
+      information may be requested to verify that the request is yours. The developer does not keep a copy of your word lists, your
+      progress or the content you add. Requests about data kept on your device can also be fulfilled directly by deleting that data yourself.</p>
 
     <h2>10. Changes</h2>
-    <p>This policy may be updated. The current version is always published on this page, with its effective date shown above.</p>
+    <p>This policy may be updated. If a future version of the App adds a new service (e.g. AI, ads or subscriptions), this policy will be
+      updated before that version is released. The current version is always published on this page, with its effective date shown above.</p>
 
     <h2>11. Contact</h2>
     <p>Gordion Lingua — <a href="mailto:gordionlingua@gmail.com">gordionlingua@gmail.com</a></p>
@@ -395,168 +327,134 @@
 
   <!-- ═══════════════════════════ ESPAÑOL ═══════════════════════════ -->
   <article id="es" lang="es">
-    <h1>Política de privacidad (Aviso informativo KVKK)</h1>
-    <p class="date">Fecha de entrada en vigor: 30 de octubre de 2026</p>
+    <h1>Política de privacidad</h1>
+    <p class="date">Fecha de entrada en vigor: 13 de diciembre de 2026</p>
 
-    <p>Esta política explica cómo la aplicación Android <strong>Gordion Lingua</strong> (“la Aplicación”) trata los datos.
-      La Aplicación es desarrollada por el desarrollador independiente Mehmet Ali Canyurt con el nombre de desarrollador <strong>Gordion Lingua</strong>.
-      Según la Ley turca de Protección de Datos Personales n.º 6698 (KVKK), el responsable del tratamiento es Mehmet Ali Canyurt;
+    <p>Esta política explica qué datos trata la aplicación Android <strong>Gordion Lingua</strong> (“la Aplicación”) y cómo.
+      La Aplicación la desarrolla el desarrollador independiente Mehmet Ali Canyurt con el nombre de desarrollador <strong>Gordion Lingua</strong>.
+      A efectos de la Ley turca de Protección de Datos Personales n.º 6698 (KVKK), el responsable del tratamiento es Mehmet Ali Canyurt;
       contacto: <a href="mailto:gordionlingua@gmail.com">gordionlingua@gmail.com</a>.</p>
 
     <div class="summary">
-      <strong>En resumen:</strong> La Aplicación no tiene registro ni cuentas de usuario, y el desarrollador no tiene un servidor que recopile tus datos.
-      Tus palabras, tu progreso y tus ajustes se guardan en tu dispositivo. Algunas funciones —como la traducción, el análisis y el reconocimiento de voz—
-      envían el texto o el audio correspondiente a los servicios de terceros indicados abajo, y solo cuando las usas.
-      El desarrollador no aloja un servidor propio. La información sobre ti solo llega directamente al desarrollador
-      si nos escribes un correo o denuncias una respuesta de IA (sección 3). Aparte de eso, en Google Play Console el desarrollador puede ver informes de descargas, ventas y suscripciones, y los
-      informes de fallos y de “la aplicación no responde” que Android envía desde dispositivos con el envío de diagnósticos activado
-      (p. ej., modelo del dispositivo, versión de Android y de la app, registro de errores). En AdMob puede ver estadísticas de impresiones
-      e ingresos publicitarios. El alcance de estos informes lo fijan los términos de Google; el desarrollador solo los usa para mejorar
-      la Aplicación y corregir errores.
+      <strong>En resumen:</strong> La Aplicación no tiene registro ni cuenta, y el desarrollador no tiene ningún servidor que recopile tus datos.
+      Tus palabras, tu progreso, tus grabaciones y tus ajustes se guardan en tu dispositivo. Esta versión de la Aplicación
+      <strong>no tiene funciones de IA, ni anuncios, ni compras dentro de la aplicación</strong>. La traducción de palabras se hace en tu
+      dispositivo con Google ML Kit; para ello, los modelos de idioma se descargan de Google. La información sobre ti solo llega directamente
+      al desarrollador si nos escribes un correo (sección 3). Aparte de eso, el desarrollador puede ver en Google Play Console las estadísticas
+      de descarga y los informes de fallos y de “la aplicación no responde” que Android envía desde los dispositivos con el envío de datos de
+      diagnóstico activado (p. ej., modelo del dispositivo, versión de Android y de la aplicación, registro del error). El alcance de estos
+      informes lo determinan las condiciones de Google; el desarrollador solo los usa para mejorar la Aplicación y corregir errores.
     </div>
 
     <h2>1. Datos guardados en tu dispositivo</h2>
-    <p>Los siguientes datos permanecen en tu dispositivo y no se envían al desarrollador:</p>
+    <p>Los siguientes datos se guardan solo en tu dispositivo y no se envían al desarrollador:</p>
     <ul>
-      <li>Palabras guardadas, tarjetas (flashcards), historial de repaso y estadísticas</li>
-      <li>Ajustes de la aplicación, preferencias de idioma y progreso de lectura</li>
-      <li>La clave API de Groq que introduzcas (en el almacenamiento privado de la Aplicación, al que otras aplicaciones no pueden acceder)</li>
-      <li>Las grabaciones de audio que crees en la Aplicación</li>
-      <li>Caché de traducciones: palabras y frases que ya tradujiste, con sus traducciones, para no volver a traducir el mismo texto</li>
-      <li>Los archivos PDF y libros electrónicos que abras en la Aplicación (no se suben a ningún servidor)</li>
-      <li>Tu progreso, racha y recompensas en la misión del nudo con Umay (las frases de voz de Umay vienen con la Aplicación y se reproducen en tu dispositivo)</li>
-      <li>El estado de la prueba gratuita y de la suscripción, y tu elección de consentimiento para anuncios</li>
-      <li>Para el tiempo diario gratuito de IA tras la prueba: el día de uso, el tiempo usado ese día, la zona horaria del primer uso y un registro local de la hora obtenida del servidor</li>
-      <li>El archivo de copia de seguridad que creas con la función de copia: se guarda en el lugar que elijas (p. ej., tu teléfono o tu
-        propio almacenamiento en la nube) y no se envía al desarrollador. No contiene claves API, datos de prueba o suscripción ni archivos de audio. La Aplicación no cifra el archivo de copia, así que guárdalo solo en un lugar de confianza.</li>
+      <li>Las palabras que guardas, las tarjetas, el historial de repaso y las estadísticas</li>
+      <li>Los ajustes de la aplicación, las preferencias de idioma y el progreso de lectura</li>
+      <li>Los archivos PDF y e-books que abres en la Aplicación y los textos que pegas (no se suben a ningún servidor)</li>
+      <li>Grabaciones de audio: las grabaciones de frases y párrafos que creas con la voz de lectura del teléfono y tu propia voz grabada con el micrófono en la práctica de lectura</li>
+      <li>Caché de traducción: palabras ya traducidas y sus traducciones, para no tener que traducirlas de nuevo</li>
+      <li>Tu progreso, tu racha y tus recompensas en la misión del nudo con Umay (los audios de Umay vienen con la Aplicación y se reproducen en tu dispositivo)</li>
+      <li>El registro del período de uso de 30 días: qué versión inició el período y cuánto se ha usado (consulta “Período de uso” en la sección 2)</li>
+      <li>Registros internos de estado de la Aplicación (p. ej., fecha del primer uso y la hora más avanzada vista en el dispositivo); no se envían al desarrollador</li>
+      <li>La información de uso de los últimos 30 días (las horas en que usas la Aplicación y el tiempo en cada sección), usada para decidir cuándo mostrar recordatorios; las entradas más antiguas se eliminan automáticamente</li>
+      <li>Las copias de seguridad que creas con la función de copia: el archivo se guarda en el lugar que elijas (p. ej., tu teléfono o tu propio
+        almacenamiento en la nube) y no se envía al desarrollador. No contiene archivos de audio ni el registro del período de uso. La Aplicación
+        no cifra el archivo de copia, así que guárdalo en un lugar de confianza.</li>
     </ul>
-    <p>Si la copia de seguridad de Android en tu cuenta de Google está activada, Android puede guardar estos datos en tu cuenta de Google.
-      Esa copia está controlada por Google y puede desactivarse en los ajustes del dispositivo. Esta copia del sistema es distinta del
-      archivo de copia de la propia Aplicación: la parte de los datos anteriores que cumple las reglas de copia de Android (p. ej., las grabaciones) puede incluirse en ella. Tus claves API, en cambio, se excluyen de la copia de seguridad de Android en tu cuenta de Google y de la transferencia entre dispositivos; en un dispositivo nuevo tendrás que introducir tu clave de nuevo. El registro del tiempo diario gratuito puede incluirse en esta copia del sistema para que el tiempo no se reinicie al reinstalar la Aplicación; el ancla de tiempo del dispositivo usada para verificar la hora, en cambio, se excluye de la copia y de la transferencia entre dispositivos.</p>
+    <p>Si la copia de seguridad de Android en tu cuenta de Google está activada en tu dispositivo, la parte de estos datos que permiten las reglas
+      de copia de Android puede copiarse en tu cuenta de Google. Esta copia la controla Google y puede desactivarse en los ajustes del dispositivo;
+      es distinta del archivo de copia propio de la Aplicación. El registro del período de uso puede incluirse en esta copia del sistema para que
+      el período no se reinicie al reinstalar la Aplicación.</p>
 
-    <h2>2. Datos enviados a servicios de terceros</h2>
-    <p>Las funciones siguientes envían datos al servicio correspondiente para funcionar. La Aplicación envía estos datos al servicio
-      correspondiente para la acción que inicias; el desarrollador no los ve ni los guarda en sus propios sistemas. Los datos se rigen por
-      la política de privacidad y los plazos de conservación de cada servicio. Los servidores de estos servicios están fuera de Turquía. Las solicitudes
-      se envían directamente desde tu dispositivo al servicio cuando inicias una acción; en Groq se usa la clave API que introdujiste.</p>
-
-    <h3>Groq (IA)</h3>
-    <p>El texto que analizas (análisis de frases, descubrimiento de palabras y funciones similares), las frases que traduces en el lector, tus grabaciones de voz en la práctica
-      de conversación y de shadowing (para transcribirlas) y el texto que se lee en voz alta se envían a Groq <strong>con la clave API que tú proporcionas</strong>.
-      Según la información publicada por Groq, por defecto Groq no conserva estas solicitudes; solo en casos como la resolución de errores o la investigación de abusos puede
-      registrar temporalmente las entradas y salidas, durante un máximo de 30 días (salvo que la ley exija conservarlos más tiempo). Groq también conserva datos de uso, como el número de solicitudes, para medir el servicio; estos datos no incluyen el texto que envías ni las respuestas. Tras la prueba, para los usuarios sin Premium, la Aplicación puede enviar una breve solicitud al servidor de Groq al abrir una de estas funciones, solo para obtener la hora actual y calcular correctamente el tiempo diario gratuito de IA. Esta solicitud no incluye contenido como texto o audio; la hora se pide primero sin clave y, si no se obtiene, se consulta la lista de modelos de Groq con tu clave API y de la respuesta solo se usa la hora. Como en cualquier conexión a internet, tu dirección IP y los datos técnicos de la conexión llegan a Groq y se tratan según sus propias condiciones. Las condiciones exactas de conservación dependen de la configuración de tu cuenta de Groq y de sus términos vigentes; el desarrollador no las controla. Te recomendamos no enviar a las funciones de IA información sensible o personal que no quieras compartir.
-      <a href="https://groq.com/privacy-policy/">Política de privacidad de Groq</a></p>
-
-    <h3>Texto a voz de Android</h3>
-    <p>En las locuciones que usan la voz de lectura del teléfono, el texto se envía al motor de texto a voz seleccionado en tu
-      dispositivo (p. ej., Servicios de voz de Google). Que ese motor procese el texto solo en el dispositivo o en línea depende del
-      motor elegido y de los ajustes de tu dispositivo; si el motor pertenece a otro proveedor, se aplican sus condiciones de privacidad.</p>
+    <h2>2. Período de uso y servicios de terceros</h2>
+    <h3>Período de uso</h3>
+    <p>Esta versión de la Aplicación puede usarse durante 30 días desde la primera apertura. El período se calcula solo en tu dispositivo, con el
+      registro propio de la Aplicación; no se contacta con ningún servidor ni se envía nada al desarrollador. Cuando termina el período, se bloquean
+      el lector (PDF, e-book, texto), las tarjetas, el juego de palabras, la práctica de lectura, las grabaciones de audio y la misión del nudo con
+      Umay; tu lista de palabras (incluido añadir y traducir palabras), las estadísticas, la clasificación, los ajustes y la copia/restauración siguen
+      disponibles, y <strong>no se elimina ningún dato</strong>. Cuando se publica una versión que renueva el período de uso, el período vuelve a
+      empezar al instalar y abrir esa actualización. Restaurar una copia de seguridad no cambia el período de uso.</p>
 
     <h3>Google ML Kit (traducción en el dispositivo)</h3>
-    <p>Las palabras que tocas (y, si no tienes clave de Groq, todas las traducciones) se traducen en tu dispositivo con ML Kit. Los modelos de idioma se descargan de Google; la traducción se realiza en tu dispositivo y el texto
-      traducido no sale de él. ML Kit puede enviar a Google información técnica limitada como datos del dispositivo y de la aplicación, métricas de rendimiento y diagnóstico, y los idiomas de origen y destino elegidos para prestar el servicio y medir su uso.
-      <a href="https://developers.google.com/ml-kit/terms">Términos de ML Kit</a></p>
-
-    <h3>YouTube</h3>
-    <p>Los vídeos de la práctica de shadowing se reproducen en un reproductor de YouTube integrado en la Aplicación. YouTube y Google
-      pueden tratar datos como tu dirección IP y el vídeo visto según sus propios términos.
-      <a href="https://www.youtube.com/t/terms">Términos del servicio de YouTube</a> ·
+    <p>Las palabras que tocas se traducen en tu dispositivo con ML Kit. Los modelos de idioma (unos 30 MB por idioma) se descargan de Google;
+      la traducción se hace en tu dispositivo y el texto traducido no sale de él. Los modelos que falten pueden descargarse en segundo plano con wifi. Para operar el servicio y medir su uso, ML Kit puede enviar a
+      Google información técnica limitada, como información del dispositivo y de la aplicación, métricas de rendimiento y diagnóstico, y los
+      idiomas de origen y destino elegidos. Como en cualquier conexión a internet, tu dirección IP llega a Google al descargar un modelo.
+      <a href="https://developers.google.com/ml-kit/terms">Condiciones de ML Kit</a> ·
       <a href="https://policies.google.com/privacy">Política de privacidad de Google</a></p>
 
-    <h3>Google AdMob (anuncios)</h3>
-    <p>Los anuncios se muestran en la pantalla de inicio solo cuando termina la prueba gratuita y solo si no tienes suscripción;
-      durante la prueba y para los suscriptores la Aplicación no solicita anuncios. Cuando se muestran anuncios, Google AdMob puede tratar
-      datos como identificadores del dispositivo (p. ej., el ID de publicidad), información del dispositivo, ubicación aproximada
-      (dirección IP), interacciones con los anuncios y datos de diagnóstico para mostrar y medir anuncios y prevenir fraudes.
-      En el Espacio Económico Europeo, el Reino Unido y Suiza se te pide el consentimiento mediante el formulario de Google antes
-      de mostrar anuncios; puedes cambiar tu elección en cualquier momento en <em>Opciones de privacidad de anuncios</em>, en los Ajustes de la Aplicación.
-      Puedes limitar los anuncios personalizados o eliminar tu ID de publicidad en
-      <em>Ajustes → Google → Anuncios</em> de tu dispositivo.
-      <a href="https://policies.google.com/technologies/partner-sites">Cómo usa Google los datos de las aplicaciones asociadas</a></p>
+    <h3>Texto a voz de Android</h3>
+    <p>Cuando la Aplicación lee en voz alta con la voz del teléfono o crea una grabación, el texto se pasa al motor de texto a voz seleccionado en
+      tu dispositivo (p. ej., los Servicios de voz de Google). Que ese motor procese el texto solo en el dispositivo o en línea depende del motor
+      y de los ajustes de tu dispositivo; si pertenece a otro proveedor, se aplican las condiciones de privacidad de ese proveedor.</p>
 
-    <h3>Facturación de Google Play</h3>
-    <p>Si realizas una compra integrada o te suscribes, el pago lo gestiona íntegramente Google Play.
-      Los datos de tu tarjeta o de pago no se comparten con el desarrollador. La Aplicación comprueba con Google Play, en tu
-      dispositivo, si tu suscripción está activa y qué plan tienes, tratando en el dispositivo el registro de compra que proporciona
-      Google Play (p. ej., el producto y el ID de compra). Este registro no se envía a ningún servidor del desarrollador; el desarrollador
-      no tiene tal servidor. Según sus propios términos, Google Play también muestra al desarrollador datos del pedido (p. ej., número
-      de pedido, producto, país) en Play Console.
+    <h3>Google Play</h3>
+    <p>La Aplicación se distribuye a través de Google Play. Google Play gestiona las descargas y actualizaciones según sus propias condiciones y
+      ofrece al desarrollador estadísticas agregadas e informes de fallos (de los dispositivos con el envío de datos de diagnóstico activado).
+      Esta versión de la Aplicación no tiene anuncios, ni servicio de IA, ni compras dentro de la aplicación; la Aplicación no se conecta al
+      servicio de facturación de Google Play.
       <a href="https://policies.google.com/privacy">Política de privacidad de Google</a></p>
 
     <h2>3. Cuando nos escribes un correo</h2>
-    <p>El botón <em>Enviar comentarios</em> de la Aplicación
-      abre la aplicación de correo de tu dispositivo; la Aplicación no envía ningún dato.
-      Si envías el correo, nos llegan tu dirección de correo, tu mensaje, los datos técnicos añadidos debajo (versión de la aplicación,
-      modelo del dispositivo, versión de Android, idioma de la aplicación). Puedes editarlos o borrarlos antes de enviarlo.
-      Esta información solo se usa para responderte y resolver problemas. La correspondencia se guarda mediante el servicio Gmail
-      y está sujeta a los términos aplicables de Google; el desarrollador no la comparte con fines de marketing ni de otro tipo. Se
-      reservan las obligaciones legales.
-      Los correos se guardan en la cuenta de Gmail del desarrollador, es decir, en servidores de Google fuera de Turquía, durante un máximo
-      de 2 años desde la fecha del último mensaje. Si existe una controversia legal o una obligación legal de conservación, la correspondencia correspondiente puede conservarse más tiempo, solo durante el tiempo necesario. Para que se eliminen tus mensajes antes, basta con escribir a la misma dirección.</p>
-    <p><strong>Denuncias de respuestas de IA:</strong> La denuncia que envías desde la ventana <em>Denunciar respuesta</em> (el motivo que
-      elegiste, el texto de la respuesta de IA denunciada, tus detalles opcionales, la función, la versión y el idioma de la aplicación) se
-      envía desde la propia Aplicación, mediante una conexión cifrada, a un archivo de Hojas de cálculo de Google en la cuenta de Google del
-      desarrollador (mediante Google Apps Script). Con la denuncia no se envían tu correo, tu nombre ni el ID de tu dispositivo; al procesar
-      la solicitud, Google puede tratar información técnica como tu dirección IP según sus propios términos. Las denuncias solo se usan para
-      revisar el contenido de IA, evitar respuestas inapropiadas y mejorar las funciones, y se conservan como máximo 1 año; las más antiguas se eliminan automáticamente. Si existe una controversia legal o una obligación legal de conservación, la denuncia correspondiente puede conservarse más tiempo, solo durante el tiempo necesario. No escribas datos personales o sensibles, como tu nombre, correo, teléfono o datos de salud, en los campos de detalles o de texto pegado; si lo haces, se enviarán con la denuncia. Cada denuncia enviada recibe un número aleatorio que se muestra en pantalla; no es un ID del dispositivo ni se usa para rastrearte. Si una denuncia
-      no puede enviarse, se ofrece la opción de enviarla por correo.</p>
+    <p>Nuestra dirección de soporte aparece en la página de la Aplicación en Google Play y en esta página; dentro de la Aplicación no hay ninguna
+      función que envíe comentarios. Si nos escribes, llegan al desarrollador tu dirección de correo, tu nombre (si tu cuenta de correo lo muestra)
+      y lo que escribas en el mensaje. Por favor, no envíes información personal innecesaria, como contraseñas o documentos privados. Esta
+      información se usa solo para responderte y resolver problemas; el desarrollador no la comparte con fines de marketing ni de otro tipo.
+      Quedan a salvo las obligaciones legales. Los correos se guardan en la cuenta de Gmail del desarrollador, es decir, en servidores de Google
+      fuera de Turquía, y se conservan como máximo 2 años desde el último mensaje. Si existe un litigio o una obligación legal de conservación,
+      la correspondencia correspondiente puede conservarse más tiempo, solo el necesario. Para que se elimine antes, basta con escribir a la misma dirección.</p>
 
     <h2>4. Bases legales y transferencias al extranjero</h2>
-    <p><strong>Forma de obtención:</strong> Tus datos personales se obtienen, por medios automatizados o parcialmente automatizados, a
-      través del contenido que escribes o añades en la Aplicación, las grabaciones que inicias y las funciones que usas, los servicios
-      de terceros a los que se conectan esas funciones (sección 2), el sistema de compras de Google Play y los correos que nos envías.
-      Los datos que solo permanecen en tu dispositivo no se transfieren al desarrollador.</p>
+    <p>Respecto a los datos que trata en relación con ML Kit y Google Play, Google es un responsable del tratamiento independiente según sus propias condiciones.</p>
+    <p><strong>Cómo se obtienen los datos:</strong> Tus datos personales se obtienen, por medios automatizados o parcialmente automatizados, a
+      través de los correos que nos envías y de los servicios de Google que usa la Aplicación (sección 2). Los datos que se quedan solo en tu
+      dispositivo no se transfieren al desarrollador.</p>
     <div class="tw"><table>
       <tr><th>Tratamiento</th><th>Finalidad</th><th>Base legal (KVKK)</th><th>Dónde</th></tr>
       <tr><td data-label="Tratamiento">Correos de soporte</td><td data-label="Finalidad">Responderte, resolver problemas</td><td data-label="Base legal (KVKK)">Art. 5/2-f: interés legítimo (responder a la comunicación que iniciaste)</td><td data-label="Dónde">Google (Gmail), extranjero</td></tr>
-      <tr><td data-label="Tratamiento">Denuncias de respuestas de IA</td><td data-label="Finalidad">Revisar la denuncia, evitar respuestas inapropiadas, mejorar las funciones</td><td data-label="Base legal (KVKK)">Art. 5/2-f: interés legítimo (revisar una denuncia que iniciaste)</td><td data-label="Dónde">Google (Apps Script / Hojas de cálculo), extranjero</td></tr>
-      <tr><td data-label="Tratamiento">Anuncios (solo al terminar la prueba, sin suscripción)</td><td data-label="Finalidad">Mostrar y medir anuncios, prevenir fraudes</td><td data-label="Base legal (KVKK)">Google los trata como responsable según sus propios términos; en el EEE, el Reino Unido y Suiza se pide tu consentimiento con el formulario de Google</td><td data-label="Dónde">Google AdMob, extranjero</td></tr>
-      <tr><td data-label="Tratamiento">Texto y audio enviados a Groq</td><td data-label="Finalidad">Análisis de frases, descubrimiento de palabras, práctica de conversación y shadowing, traducción de frases</td><td data-label="Base legal (KVKK)">Art. 5/2-c: ofrecer la función que pides (Condiciones de uso); se envía directamente desde tu dispositivo con tu clave</td><td data-label="Dónde">Groq, extranjero</td></tr>
-      <tr><td data-label="Tratamiento">Datos técnicos de ML Kit</td><td data-label="Finalidad">Prestar el servicio de traducción en el dispositivo, descargar modelos de idioma</td><td data-label="Base legal (KVKK)">Google los trata según los términos de ML Kit</td><td data-label="Dónde">Google, extranjero</td></tr>
-      <tr><td data-label="Tratamiento">Reproductor de YouTube</td><td data-label="Finalidad">Reproducir vídeos en la práctica de shadowing</td><td data-label="Base legal (KVKK)">Google/YouTube los tratan como responsables según sus propios términos</td><td data-label="Dónde">Google, extranjero</td></tr>
-      <tr><td data-label="Tratamiento">Pagos y verificación de suscripción</td><td data-label="Finalidad">Compras; verificar que la suscripción está activa</td><td data-label="Base legal (KVKK)">Google Play gestiona el sistema de pago según sus propios términos</td><td data-label="Dónde">Google, extranjero</td></tr>
+      <tr><td data-label="Tratamiento">Datos técnicos de ML Kit</td><td data-label="Finalidad">Funcionamiento de la traducción en el dispositivo, descarga de modelos de idioma</td><td data-label="Base legal (KVKK)">Los trata Google según las condiciones de ML Kit</td><td data-label="Dónde">Google, extranjero</td></tr>
+      <tr><td data-label="Tratamiento">Estadísticas e informes de fallos de Google Play</td><td data-label="Finalidad">Distribución de la Aplicación, corrección de errores</td><td data-label="Base legal (KVKK)">Los trata Google según sus propias condiciones. Que el desarrollador vea los informes de Play Console: art. 5/2-f, interés legítimo (corregir errores)</td><td data-label="Dónde">Google, extranjero</td></tr>
     </table></div>
-    <p>Los datos guardados en tu dispositivo (sección 1) no se envían al desarrollador y permanecen en él hasta que los borres o desinstales la Aplicación.</p>
+    <p>Los datos guardados en tu dispositivo (sección 1) no se envían al desarrollador y permanecen en tu dispositivo hasta que desinstales la Aplicación o los elimines.</p>
 
     <h2>5. Permisos de la aplicación</h2>
     <ul>
-      <li><strong>Micrófono:</strong> Solo se usa cuando inicias una grabación (práctica de lectura, conversación y shadowing).
-        Las grabaciones se guardan en tu dispositivo; en las funciones que requieren reconocimiento de voz se envían a Groq, como se indica arriba.</li>
-      <li><strong>Internet y estado de la red:</strong> Para la traducción, el análisis y los anuncios, y para pasar al modo sin conexión.</li>
-      <li><strong>Notificaciones:</strong> Para mostrar recordatorios e información, incluidos los recordatorios de Umay. La hora y el contenido de los recordatorios se determinan solo en su dispositivo, a partir de la información de uso de los últimos 30 días guardada en él (las horas en que usa la aplicación y el tiempo que pasa en cada función); esta información no se envía desde el dispositivo y la más antigua se elimina automáticamente.
-        Las notificaciones se crean en su dispositivo y pueden desactivarse en los ajustes del dispositivo.</li>
+      <li><strong>Micrófono:</strong> Solo se usa cuando inicias una grabación en la práctica de lectura. Las grabaciones se guardan en tu dispositivo y no se envían a ningún sitio.</li>
+      <li><strong>Internet y estado de la red:</strong> Se usan para descargar los modelos de idioma de traducción y para pasar al modo sin conexión cuando no hay internet.</li>
+      <li><strong>Notificaciones:</strong> Se usan para mostrar recordatorios y avisos informativos, incluidos los recordatorios de Umay.
+        Su momento y contenido se deciden solo en tu dispositivo; pueden desactivarse en los ajustes del dispositivo.</li>
+      <li><strong>Trabajo en segundo plano (mantener activo, iniciar al arrancar, servicio en primer plano):</strong> Se usa para mostrar los recordatorios a tiempo y descargar modelos de idioma en segundo plano.</li>
+      <li><strong>Permiso de facturación de Google Play:</strong> Puede aparecer en la lista de permisos por una biblioteca que usa la Aplicación; no se usa en esta versión.</li>
     </ul>
 
     <h2>6. Menores</h2>
-    <p>La Aplicación está destinada solo a usuarios de 18 años o más; no está dirigida a menores de 18 años y no recopilamos a sabiendas datos personales de ellos.
-      La clave API de Groq necesaria para las funciones de IA está sujeta a las condiciones propias de Groq. Según esas condiciones, las funciones de IA son solo para usuarios de 18 años o más; la Aplicación pide confirmar la edad antes de activarlas y no envía ninguna solicitud a Groq sin esa confirmación. La confirmación se guarda solo en tu dispositivo.</p>
+    <p>La Aplicación está pensada solo para usuarios de 18 años o más; no está dirigida a menores de 18 años y no se recopilan a sabiendas datos personales de este grupo de edad.</p>
 
     <h2>7. Eliminar tus datos</h2>
     <ul>
-      <li>Puedes eliminar todos los datos de la aplicación en tu dispositivo desde
-        <em>Ajustes → Aplicaciones → Gordion Lingua → Almacenamiento → Borrar datos</em>, o desinstalando la Aplicación.</li>
-      <li>Puedes eliminar tus claves API en cualquier momento desde la pantalla de Ajustes de la Aplicación.</li>
-      <li>Para que eliminemos los correos que nos enviaste, escribe a <a href="mailto:gordionlingua@gmail.com">gordionlingua@gmail.com</a>.</li>
-      <li>Para que eliminemos una denuncia de respuesta de IA, envía a la misma dirección el número de denuncia que se mostró en pantalla.</li>
-      <li>Para los datos tratados por servicios de terceros, usa las opciones de eliminación de cada servicio. Borrar los datos de tu
-        dispositivo no elimina los datos enviados antes a estos servicios; se rigen por los plazos de conservación de cada servicio.</li>
+      <li>Puedes eliminar todos los datos de la Aplicación en tu dispositivo con <em>Ajustes → Aplicaciones → Gordion Lingua → Almacenamiento → Borrar datos</em>
+        o desinstalando la Aplicación. Esto también elimina tu lista de palabras y tu progreso; haz antes una copia si quieres conservarlos.</li>
+      <li>Puedes pedir que se eliminen los correos que nos enviaste escribiendo a <a href="mailto:gordionlingua@gmail.com">gordionlingua@gmail.com</a>.</li>
+      <li>Para los datos que trata Google, puedes usar las opciones de eliminación de Google. Eliminar los datos de tu dispositivo no elimina los
+        datos técnicos ya enviados a Google.</li>
     </ul>
 
     <h2>8. Seguridad</h2>
-    <p>El desarrollador no usa un servidor propio; las denuncias de respuestas de IA se guardan en la infraestructura de Google, en una hoja privada a la que solo accede el desarrollador, y las de más de un año se eliminan automáticamente. La Aplicación se comunica con los servicios de terceros mediante
-      conexiones cifradas (HTTPS). Los datos de la Aplicación y las claves API se guardan en el almacenamiento privado de Android, al que
-      otras aplicaciones no pueden acceder. Las claves API no se escriben en los registros (logs) ni se incluyen en el archivo de copia de la propia Aplicación ni en la copia de seguridad del sistema Android.</p>
+    <p>El desarrollador no usa un servidor propio. Las conexiones a internet de la Aplicación usan conexiones cifradas (HTTPS).
+      Los datos de la Aplicación se guardan en el almacenamiento privado de Android, al que otras aplicaciones no pueden acceder.</p>
 
     <h2>9. Tus derechos</h2>
-    <p>Para ejercer tus derechos del artículo 11 de la KVKK (información, rectificación, supresión, oposición, etc.) o derechos
-      similares según otras leyes como el RGPD de la UE, escribe a <a href="mailto:gordionlingua@gmail.com">gordionlingua@gmail.com</a>.
-      Las solicitudes se responden en un plazo máximo de 30 días según el artículo 13 de la KVKK. Se reserva tu derecho a reclamar
-      ante la Autoridad turca de Protección de Datos Personales o tu autoridad local. Puede pedirse información adicional para verificar que la solicitud es tuya. El desarrollador no guarda una copia de tus listas de palabras, tu progreso ni el contenido
-      que añades. La correspondencia de soporte, las denuncias de respuestas de IA y los informes que Google Play y AdMob ofrecen al desarrollador se tratan como se
-      describe en esta política. Las solicitudes sobre los datos guardados en tu dispositivo también pueden atenderse directamente eliminándolos.</p>
+    <p>Para ejercer los derechos del artículo 11 de la KVKK (solicitar información, rectificación, supresión, oposición, etc.) o, si vives fuera de
+      Turquía, derechos similares según otras leyes como el RGPD de la UE, escribe a <a href="mailto:gordionlingua@gmail.com">gordionlingua@gmail.com</a>.
+      Las solicitudes se responden en un plazo máximo de 30 días según el artículo 13 de la KVKK. Se reserva tu derecho a reclamar ante la Autoridad
+      turca de Protección de Datos Personales o tu autoridad local. Puede pedirse información adicional para verificar que la solicitud es tuya.
+      El desarrollador no guarda una copia de tus listas de palabras, tu progreso ni el contenido que añades. Las solicitudes sobre los datos
+      guardados en tu dispositivo también pueden atenderse directamente eliminándolos.</p>
 
     <h2>10. Cambios</h2>
-    <p>Esta política puede actualizarse. La versión vigente siempre se publica en esta página, con su fecha de entrada en vigor indicada arriba.</p>
+    <p>Esta política puede actualizarse. Si una versión futura de la Aplicación añade un servicio nuevo (p. ej., IA, anuncios o suscripciones), esta
+      política se actualizará antes de publicar esa versión. La versión vigente siempre se publica en esta página, con su fecha de entrada en vigor indicada arriba.</p>
 
     <h2>11. Contacto</h2>
     <p>Gordion Lingua — <a href="mailto:gordionlingua@gmail.com">gordionlingua@gmail.com</a></p>
